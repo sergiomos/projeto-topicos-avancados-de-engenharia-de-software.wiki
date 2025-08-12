@@ -1,5 +1,3 @@
-# 📄 Relatório de Arquitetura – Sistema de Kanban
-
 ## 1. Visão Geral  
 O sistema de **Kanban** será desenvolvido com **arquitetura moderna e desacoplada**, explorando **reuso de componentes** para aumentar a produtividade e reduzir custos.  
 - **Backend**: NestJS + Prisma  
